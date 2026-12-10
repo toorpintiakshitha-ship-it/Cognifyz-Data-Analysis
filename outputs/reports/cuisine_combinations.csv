@@ -1,0 +1,1175 @@
+Cuisine Combination,Restaurant Count
+Chinese + North Indian,1782
+Mughlai + North Indian,831
+Fast Food + North Indian,485
+Continental + North Indian,468
+Chinese + Fast Food,466
+North Indian + South Indian,405
+Chinese + Mughlai,379
+Chinese + South Indian,344
+Chinese + Continental,303
+Italian + North Indian,295
+Bakery + Desserts,285
+Continental + Italian,274
+Mithai + Street Food,245
+Bakery + Fast Food,225
+Chinese + Italian,220
+Fast Food + Pizza,195
+Chinese + Thai,184
+North Indian + Street Food,172
+Desserts + Fast Food,161
+Cafe + Italian,157
+Burger + Fast Food,149
+Desserts + Ice Cream,133
+Fast Food + South Indian,130
+Italian + Pizza,126
+Fast Food + Italian,123
+Mithai + North Indian,123
+Cafe + Continental,115
+American + Fast Food,111
+South Indian + Street Food,111
+Chinese + Street Food,108
+Fast Food + Raw Meats,103
+Mithai + South Indian,103
+Beverages + Fast Food,98
+Fast Food + Street Food,94
+Chinese + Mithai,94
+Asian + North Indian,89
+Cafe + Chinese,87
+Italian + Mexican,84
+Healthy Food + Salad,84
+Biryani + North Indian,77
+Asian + Chinese,73
+Cafe + North Indian,72
+Cafe + Fast Food,70
+American + Italian,69
+Fast Food + Healthy Food,68
+Asian + Continental,67
+American + Salad,65
+American + Healthy Food,65
+North Indian + Raw Meats,65
+Fast Food + Salad,64
+European + North Indian,63
+Fast Food + Mithai,62
+American + Burger,60
+Mexican + North Indian,57
+North Indian + Thai,56
+Cafe + Desserts,55
+Bakery + Cafe,53
+Beverages + Desserts,52
+Chinese + Japanese,51
+Asian + Thai,50
+Continental + Mexican,50
+American + Continental,50
+Chinese + Mexican,49
+Mediterranean + North Indian,49
+Continental + Fast Food,49
+Chinese + Seafood,46
+Japanese + Thai,46
+Biryani + Mughlai,45
+American + North Indian,45
+Japanese + Sushi,44
+Desserts + North Indian,44
+Finger Food + North Indian,43
+Chinese + Desserts,42
+Bakery + Chinese,42
+Italian + Mediterranean,39
+European + Italian,39
+Desserts + Street Food,39
+Continental + Thai,38
+North Indian + Seafood,38
+Continental + European,36
+Continental + Mughlai,35
+Continental + Mediterranean,34
+Bakery + Italian,33
+Italian + Lebanese,33
+Asian + Italian,32
+Burger + Desserts,32
+Finger Food + Italian,32
+American + Mexican,31
+Italian + Thai,31
+Chinese + Tibetan,31
+American + Seafood,29
+Desserts + South Indian,29
+Asian + Japanese,28
+Desserts + Italian,28
+Cafe + Mexican,28
+Continental + Finger Food,28
+Cafe + Tea,28
+Fast Food + Mughlai,28
+Continental + Healthy Food,27
+European + Mediterranean,26
+Desserts + Mithai,25
+American + Cafe,24
+Cafe + European,23
+Lebanese + North Indian,22
+Asian + European,21
+Seafood + Steak,21
+Continental + Seafood,21
+Mughlai + South Indian,21
+Asian + Mediterranean,21
+Bakery + North Indian,21
+American + Steak,20
+Beverages + North Indian,20
+Fast Food + Ice Cream,19
+Beverages + Street Food,19
+Continental + Lebanese,19
+Bengali + North Indian,19
+Burger + Pizza,18
+American + Chinese,18
+Chinese + Mediterranean,18
+Continental + Desserts,18
+Continental + South Indian,18
+Malaysian + Thai,18
+Beverages + Ice Cream,18
+Bakery + Mithai,18
+Biryani + Chinese,17
+Beverages + Chinese,17
+Chinese + Finger Food,17
+Bakery + Pizza,17
+Asian + Seafood,16
+Italian + Seafood,16
+Healthy Food + Juices,16
+American + Asian,15
+Arabian + Lebanese,15
+Pizza + Sandwich,15
+American + Breakfast,15
+Cafe + Pizza,15
+American + European,15
+Fast Food + Mexican,15
+Chinese + Malaysian,15
+Fast Food + Tea,15
+Chinese + Lebanese,15
+American + Tex-Mex,14
+Chinese + European,14
+Lebanese + Mexican,14
+Biryani + Hyderabadi,14
+Italian + Mughlai,14
+American + BBQ,13
+Asian + Sushi,13
+Thai + Vietnamese,13
+Indian + North Indian,13
+Beverages + Healthy Food,13
+Healthy Food + North Indian,13
+Bakery + South Indian,13
+North Indian + Rajasthani,13
+Seafood + Thai,13
+Bakery + Continental,13
+Japanese + Seafood,12
+Burger + Sandwich,12
+American + Pizza,12
+Asian + Vietnamese,12
+Burger + Continental,12
+Continental + Pizza,12
+Biryani + Fast Food,12
+Continental + Salad,12
+Lebanese + Mediterranean,12
+Beverages + South Indian,12
+American + Mediterranean,11
+American + Sandwich,11
+Desserts + Pizza,11
+Chinese + Indian,11
+Chinese + Vietnamese,11
+Mexican + Thai,11
+Healthy Food + Italian,11
+Italian + South Indian,11
+Hyderabadi + North Indian,11
+Bakery + Street Food,11
+Goan + Seafood,11
+Beverages + Mithai,11
+American + Desserts,10
+Steak + Sushi,10
+Sushi + Thai,10
+Mexican + Tex-Mex,10
+Chinese + Pizza,10
+Seafood + Sushi,10
+Japanese + Vietnamese,10
+Goan + North Indian,10
+Beverages + Italian,10
+Beverages + Cafe,10
+North Indian + Pizza,10
+Asian + Malaysian,10
+Japanese + Malaysian,10
+Continental + Goan,10
+Italian + Japanese,10
+Burger + Seafood,9
+Japanese + Steak,9
+American + Southern,9
+American + Bar Food,9
+Beverages + Continental,9
+Chettinad + North Indian,9
+Italian + Salad,9
+Bakery + Beverages,9
+Asian + Fast Food,9
+Kashmiri + North Indian,9
+Burger + Grill,9
+Japanese + Korean,8
+Bar Food + Brazilian,8
+Mediterranean + Middle Eastern,8
+Arabian + Middle Eastern,8
+Indian + Pakistani,8
+Mediterranean + Thai,8
+Burger + Italian,8
+Arabian + North Indian,8
+Chettinad + South Indian,8
+Kerala + South Indian,8
+Seafood + South Indian,8
+Japanese + North Indian,8
+European + Finger Food,8
+Malaysian + Vietnamese,8
+Chettinad + Chinese,8
+Cafe + Healthy Food,8
+Bar Food + Pizza,7
+Breakfast + Burger,7
+Desserts + Sandwich,7
+Burger + Cafe,7
+Arabian + Mediterranean,7
+Burmese + Chinese,7
+Burmese + Thai,7
+Burger + Chinese,7
+Beverages + Juices,7
+Juices + Salad,7
+Awadhi + Mughlai,7
+Chinese + Korean,7
+Lebanese + Thai,7
+Asian + Mughlai,7
+Burger + Finger Food,7
+European + Pizza,7
+Cafe + Lebanese,7
+Ice Cream + North Indian,7
+North Indian + Tibetan,7
+Kebab + Turkish Pizza,7
+American + Bakery,6
+American + Japanese,6
+Asian + Vegetarian,6
+Italian + Sandwich,6
+Bar Food + Burger,6
+Sandwich + Seafood,6
+Chinese + Sushi,6
+Burger + Steak,6
+Bakery + Burger,6
+Indonesian + Thai,6
+European + Thai,6
+Continental + Indian,6
+Burger + Mexican,6
+African + Portuguese,6
+Gujarati + Rajasthani,6
+Mediterranean + Mexican,6
+Desserts + European,6
+Cafe + Mediterranean,6
+Italian + Spanish,6
+Mughlai + Seafood,6
+Mughlai + Thai,6
+Continental + Juices,6
+Japanese + Tibetan,6
+Awadhi + North Indian,6
+Chinese + Healthy Food,6
+Curry + Indian,6
+Asian + Indian,5
+European + Seafood,5
+Mediterranean + Seafood,5
+BBQ + Steak,5
+BBQ + Burger,5
+Mexican + Southwestern,5
+Coffee and Tea + Modern Australian,5
+Spanish + Tapas,5
+French + Italian,5
+Burger + European,5
+Indian + South Indian,5
+Indian + Street Food,5
+Chinese + Goan,5
+Biryani + South Indian,5
+Burger + North Indian,5
+Desserts + Juices,5
+Bakery + Mexican,5
+Burmese + Japanese,5
+Burmese + Malaysian,5
+Thai + Tibetan,5
+Gujarati + North Indian,5
+American + Thai,5
+Chinese + Raw Meats,5
+Italian + Juices,5
+Asian + Korean,5
+Kashmiri + Mughlai,5
+Bengali + Chinese,5
+Chettinad + Seafood,5
+Finger Food + Pizza,5
+Desserts + Healthy Food,5
+Afghani + North Indian,5
+Lucknowi + Mughlai,5
+Bengali + Mughlai,5
+Continental + Street Food,5
+Desserts + Tea,5
+Desserts + Finger Food,5
+Middle Eastern + North Indian,5
+Chinese + Kashmiri,5
+European + Mexican,5
+Fast Food + Thai,5
+Grill + Seafood,5
+Asian + Filipino,4
+Bar Food + Seafood,4
+BBQ + Seafood,4
+Bar Food + Sandwich,4
+Seafood + Vegetarian,4
+Breakfast + Diner,4
+Breakfast + Sandwich,4
+Caribbean + Seafood,4
+American + Sushi,4
+BBQ + Southern,4
+Mediterranean + Pizza,4
+Cafe + Coffee and Tea,4
+Greek + Mediterranean,4
+Hawaiian + Seafood,4
+Cafe + French,4
+Bakery + European,4
+Chinese + Indonesian,4
+Afghani + Pakistani,4
+Lebanese + Middle Eastern,4
+Beverages + Pizza,4
+Asian + South Indian,4
+Beverages + Burger,4
+Cafe + Seafood,4
+Burger + Tex-Mex,4
+Mediterranean + Spanish,4
+Beverages + Salad,4
+Continental + Japanese,4
+Cafe + Street Food,4
+Fast Food + Lebanese,4
+Lucknowi + North Indian,4
+American + Finger Food,4
+Nepalese + Tibetan,4
+Mughlai + Street Food,4
+Bakery + Healthy Food,4
+North Indian + Salad,4
+Indonesian + Malaysian,4
+Andhra + Seafood,4
+Andhra + North Indian,4
+Desserts + Mexican,4
+Chinese + Kerala,4
+Continental + Kerala,4
+Biryani + Kerala,4
+Desserts + Mediterranean,4
+Desserts + Seafood,4
+American + Lebanese,4
+Chinese + Tea,4
+Italian + Tea,4
+Maharashtrian + North Indian,4
+Arabian + Moroccan,4
+Lebanese + Moroccan,4
+Continental + Tex-Mex,4
+North Indian + Tex-Mex,4
+Italian + Middle Eastern,4
+Chinese + Naga,4
+Korean + Thai,4
+Asian + Mexican,4
+Continental + French,4
+Asian + Cafe,4
+Cafe + Western,4
+Indian + Seafood,3
+American + Grill,3
+Beverages + International,3
+Coffee and Tea + Sandwich,3
+Bar Food + Steak,3
+American + Diner,3
+International + Southern,3
+International + Vegetarian,3
+Cajun + Seafood,3
+Indian + Middle Eastern,3
+American + Greek,3
+Latin American + Mexican,3
+Ice Cream + Pizza,3
+Breakfast + Coffee and Tea,3
+Pizza + Seafood,3
+Indian + International,3
+Hawaiian + Steak,3
+European + French,3
+Chinese + Dim Sum,3
+Cafe + Spanish,3
+Greek + Spanish,3
+Deli + Italian,3
+Greek + Italian,3
+Sushi + Tapas,3
+Middle Eastern + Turkish,3
+Indonesian + Vietnamese,3
+Indian + Mughlai,3
+Afghani + Indian,3
+Continental + Ice Cream,3
+Burger + Healthy Food,3
+Cafe + Mughlai,3
+Italian + Street Food,3
+South Indian + Thai,3
+Asian + Burmese,3
+Continental + Spanish,3
+Gujarati + South Indian,3
+Cafe + Thai,3
+Cafe + Salad,3
+Kerala + Seafood,3
+Bengali + Seafood,3
+Iranian + Parsi,3
+Asian + Pizza,3
+American + Street Food,3
+European + Street Food,3
+Bihari + North Indian,3
+Kerala + North Indian,3
+Assamese + Chinese,3
+Andhra + Goan,3
+Andhra + Chinese,3
+Asian + Modern Indian,3
+Cafe + Ice Cream,3
+Biryani + Seafood,3
+Chinese + Mangalorean,3
+Burger + Street Food,3
+Ice Cream + Street Food,3
+Italian + Tex-Mex,3
+Fast Food + Japanese,3
+Afghani + Mughlai,3
+Fast Food + Turkish,3
+Italian + Sushi,3
+North Indian + Spanish,3
+European + Lebanese,3
+Chinese + Ice Cream,3
+Fast Food + Tibetan,3
+French + North Indian,3
+North Eastern + North Indian,3
+Indonesian + Italian,3
+Asian + Indonesian,3
+Indonesian + Sunda,3
+British + Cafe,3
+Cafe + Indian,3
+Grill + Steak,3
+Contemporary + European,3
+Cafe + Patisserie,3
+Grill + Sushi,3
+Beverages + Seafood,3
+Continental + Grill,3
+Desserts + International,3
+Grill + South African,3
+European + South African,3
+Desserts + Japanese,2
+French + Japanese,2
+Filipino + Seafood,2
+Filipino + Mexican,2
+Cafe + Korean,2
+Desserts + Korean,2
+Brazilian + Seafood,2
+Bar Food + Beverages,2
+Healthy Food + Pizza,2
+Bakery + Sandwich,2
+Beverages + Brazilian,2
+Brazilian + Grill,2
+Chinese + Vegetarian,2
+Bar Food + Tapas,2
+Steak + Tapas,2
+American + Southwestern,2
+Mexican + Spanish,2
+International + Tapas,2
+Tapas + Vegetarian,2
+Sandwich + Southern,2
+European + Spanish,2
+Italian + Vegetarian,2
+Sushi + Teriyaki,2
+American + International,2
+Mediterranean + Vegetarian,2
+American + Cajun,2
+Breakfast + Southern,2
+Diner + Southern,2
+BBQ + Cajun,2
+BBQ + Caribbean,2
+Cajun + Caribbean,2
+Vegetarian + Vietnamese,2
+Burger + Vegetarian,2
+Breakfast + Mexican,2
+Modern Australian + Tea,2
+Bar Food + Vegetarian,2
+BBQ + Sandwich,2
+Cajun + Sandwich,2
+Burger + German,2
+Breakfast + Modern Australian,2
+Bar Food + Desserts,2
+Greek + Sandwich,2
+Pizza + Vegetarian,2
+American + Tea,2
+Mediterranean + Turkish,2
+Breakfast + Vegetarian,2
+Cafe + Sandwich,2
+Latin American + Southwestern,2
+European + Tapas,2
+American + Hawaiian,2
+Breakfast + Hawaiian,2
+Asian + Burger,2
+Coffee and Tea + Desserts,2
+Seafood + Southern,2
+Chinese + Singaporean,2
+Bakery + French,2
+Cafe + Greek,2
+Desserts + Steak,2
+European + German,2
+Fast Food + Seafood,2
+Arabian + Turkish,2
+Biryani + Indian,2
+Mughlai + Pakistani,2
+Afghani + Chinese,2
+Arabian + Bakery,2
+Gujarati + Mughlai,2
+Mughlai + Rajasthani,2
+Burger + Mediterranean,2
+Armenian + Fast Food,2
+Biryani + Continental,2
+Finger Food + Thai,2
+Arabian + Asian,2
+Arabian + Continental,2
+Beverages + Mexican,2
+Arabian + Chinese,2
+Desserts + Indian,2
+Malaysian + North Indian,2
+North Indian + Parsi,2
+Rajasthani + South Indian,2
+Goan + Italian,2
+Continental + German,2
+Mediterranean + Mughlai,2
+Biryani + Lucknowi,2
+Korean + Tibetan,2
+Korean + Vietnamese,2
+Tibetan + Vietnamese,2
+Hyderabadi + Mughlai,2
+Mexican + Pizza,2
+Bengali + Fast Food,2
+North Indian + Pakistani,2
+Continental + North Eastern,2
+Biryani + Pizza,2
+Modern Indian + North Indian,2
+Healthy Food + South Indian,2
+Bengali + South Indian,2
+Awadhi + Lucknowi,2
+Charcoal Grill + Italian,2
+Cafe + Juices,2
+Desserts + Salad,2
+Andhra + Continental,2
+Andhra + Mughlai,2
+Cafe + Japanese,2
+Chinese + Rajasthani,2
+Continental + Rajasthani,2
+Finger Food + Mediterranean,2
+Lebanese + Mughlai,2
+Mangalorean + North Indian,2
+Burger + Salad,2
+Bakery + Finger Food,2
+American + British,2
+British + Continental,2
+British + Italian,2
+Finger Food + Street Food,2
+Kerala + Thai,2
+Mughlai + Pizza,2
+Andhra + South Indian,2
+Bengali + Biryani,2
+Chinese + Middle Eastern,2
+Finger Food + Mexican,2
+Bakery + Ice Cream,2
+Korean + North Indian,2
+Bakery + Deli,2
+Deli + Pizza,2
+Desserts + Turkish,2
+Chinese + North Eastern,2
+Finger Food + Middle Eastern,2
+Armenian + Mughlai,2
+Cafe + South Indian,2
+Naga + Tibetan,2
+Malaysian + Sri Lankan,2
+Bakery + Mughlai,2
+Fast Food + Juices,2
+Burmese + Continental,2
+Burmese + Mughlai,2
+Burmese + North Indian,2
+Asian + Desserts,2
+Andhra + Biryani,2
+Coffee and Tea + Western,2
+Indonesian + Western,2
+Asian + Western,2
+Japanese + Ramen,2
+Seafood + Western,2
+Kiwi + Seafood,2
+Street Food + Taiwanese,2
+Cafe + Kiwi,2
+British + Steak,2
+British + Scottish,2
+Curry + Pakistani,2
+Cafe + Curry,2
+British + Contemporary,2
+Fast Food + Steak,2
+Grill + Pizza,2
+Beverages + Grill,2
+Beverages + South African,2
+Continental + South African,2
+Desserts + Grill,2
+Desserts + South African,2
+International + Seafood,2
+Seafood + South African,2
+Burger + South African,2
+Burger + Tapas,2
+Cafe + Grill,2
+Cafe + South African,2
+Cafe + Tapas,2
+Grill + Tapas,2
+South African + Tapas,2
+Finger Food + Seafood,2
+American + Beverages,2
+Contemporary + Italian,2
+Grill + Italian,2
+North Indian + Sri Lankan,2
+Italian + World Cuisine,2
+Desserts + Kebab,2
+Desserts + Turkish Pizza,2
+Desserts + Restaurant Cafe,2
+Desserts + French,1
+Filipino + Indian,1
+European + Filipino,1
+European + Indian,1
+American + Ice Cream,1
+American + Filipino,1
+Cafe + Filipino,1
+Filipino + Italian,1
+Japanese + Mediterranean,1
+Fast Food + French,1
+Brazilian + Cafe,1
+Grill + Mexican,1
+Latin American + Peruvian,1
+Bar Food + Fast Food,1
+Brazilian + Healthy Food,1
+Brazilian + Juices,1
+Brazilian + Pizza,1
+Juices + Pizza,1
+Bakery + Brazilian,1
+Brazilian + Sandwich,1
+Beverages + French,1
+Brazilian + French,1
+BBQ + Brazilian,1
+BBQ + Grill,1
+Burger + Gourmet Fast Food,1
+Brazilian + Italian,1
+Brazilian + Mineira,1
+Brazilian + North Eastern,1
+Seafood + Tapas,1
+Southern + Southwestern,1
+Southern + Vegetarian,1
+Argentine + Desserts,1
+Argentine + Latin American,1
+Desserts + Latin American,1
+Chinese + Steak,1
+American + Caribbean,1
+Desserts + Southern,1
+Breakfast + French,1
+Mexican + Sushi,1
+Southwestern + Sushi,1
+Latin American + Steak,1
+Japanese + Teriyaki,1
+International + Sushi,1
+Mediterranean + Tapas,1
+Breakfast + Desserts,1
+Bar Food + Southern,1
+Burger + Southern,1
+Steak + Vegetarian,1
+American + Tapas,1
+Canadian + Chinese,1
+BBQ + Breakfast,1
+Indian + Mediterranean,1
+Breakfast + Greek,1
+American + French,1
+BBQ + Bar Food,1
+BBQ + Desserts,1
+American + Coffee and Tea,1
+Asian + Bubble Tea,1
+Bubble Tea + Vegetarian,1
+Bubble Tea + Vietnamese,1
+Desserts + Vegetarian,1
+Breakfast + Southwestern,1
+Coffee and Tea + Tea,1
+International + Pizza,1
+Breakfast + Pizza,1
+Australian + Cafe,1
+Burger + Cajun,1
+European + Sandwich,1
+German + Ice Cream,1
+German + Sandwich,1
+Cafe + Modern Australian,1
+Cafe + Fusion,1
+Fusion + Italian,1
+Burger + Coffee and Tea,1
+Burger + Modern Australian,1
+Coffee and Tea + Cuban,1
+Coffee and Tea + Latin American,1
+Cuban + Latin American,1
+Desserts + Greek,1
+Greek + Vegetarian,1
+Sandwich + Vegetarian,1
+Greek + Seafood,1
+Bar Food + Modern Australian,1
+International + Southwestern,1
+Salad + Sandwich,1
+New American + Tapas,1
+Brazilian + Steak,1
+Asian + Latin American,1
+Latin American + Vegetarian,1
+Sandwich + Tea,1
+Cajun + Soul Food,1
+Cajun + Southern,1
+Soul Food + Southern,1
+American + Vegetarian,1
+Southwestern + Tex-Mex,1
+European + International,1
+Caribbean + Steak,1
+Sushi + Vegetarian,1
+Indian + Vegetarian,1
+Desserts + Thai,1
+Indian + Persian,1
+Asian + Breakfast,1
+Asian + Hawaiian,1
+Ice Cream + Sandwich,1
+International + Mediterranean,1
+International + Sandwich,1
+Mediterranean + Sandwich,1
+Breakfast + Cajun,1
+Diner + Sandwich,1
+Pizza + Steak,1
+Cafe + Southern,1
+Continental + Singaporean,1
+French + Mediterranean,1
+American + Singaporean,1
+Japanese + Singaporean,1
+Chinese + Malay,1
+Indian + Malay,1
+Indian + Singaporean,1
+Malay + Seafood,1
+Malay + Singaporean,1
+Seafood + Singaporean,1
+Cantonese + Chinese,1
+Cantonese + Dim Sum,1
+Cantonese + Seafood,1
+Dim Sum + Seafood,1
+Australian + German,1
+Australian + Singaporean,1
+German + Singaporean,1
+Fast Food + Fusion,1
+Fast Food + Western,1
+Fusion + Western,1
+American + Fusion,1
+Bakery + Fusion,1
+Burger + Fusion,1
+European + Fusion,1
+Cafe + Turkish,1
+Greek + Turkish,1
+Spanish + Turkish,1
+Desserts + Diner,1
+Cajun + Mexican,1
+Caribbean + Mexican,1
+Thai + Vegetarian,1
+Bar Food + British,1
+British + Sandwich,1
+Breakfast + Spanish,1
+Breakfast + Tapas,1
+Sandwich + Steak,1
+International + Italian,1
+Italian + Southern,1
+Mexican + Vegetarian,1
+Cuban + Spanish,1
+Australian + Modern Australian,1
+Coffee and Tea + Mediterranean,1
+Australian + Coffee and Tea,1
+Australian + Tapas,1
+Coffee and Tea + Tapas,1
+Beverages + Coffee and Tea,1
+Sandwich + Sushi,1
+Sandwich + Tapas,1
+Burger + Greek,1
+Indonesian + Japanese,1
+Filipino + Japanese,1
+Mexican + Seafood,1
+Afghani + Hyderabadi,1
+Hyderabadi + Indian,1
+Hyderabadi + Pakistani,1
+Indian + Rajasthani,1
+Goan + Indian,1
+Chinese + Pakistani,1
+Bakery + Middle Eastern,1
+Chinese + Sandwich,1
+Continental + Sandwich,1
+Fast Food + Sandwich,1
+North Indian + Sandwich,1
+Beverages + Mediterranean,1
+Healthy Food + Mediterranean,1
+American + Armenian,1
+Armenian + Cafe,1
+Armenian + Continental,1
+Finger Food + South Indian,1
+Fast Food + Tex-Mex,1
+Cafe + Charcoal Grill,1
+Cafe + Steak,1
+Charcoal Grill + Steak,1
+Continental + Greek,1
+European + Greek,1
+Fast Food + Indian,1
+Continental + Malaysian,1
+French + Seafood,1
+German + Seafood,1
+Lebanese + Pizza,1
+Belgian + Cafe,1
+Arabian + Persian,1
+Lebanese + Persian,1
+North Indian + Persian,1
+Greek + Mughlai,1
+Greek + North Indian,1
+Healthy Food + Mexican,1
+Bakery + Lebanese,1
+European + Healthy Food,1
+European + Salad,1
+Asian + Bakery,1
+Rajasthani + Street Food,1
+Fast Food + North Eastern,1
+North Eastern + South Indian,1
+Biryani + Healthy Food,1
+American + Biryani,1
+Asian + Biryani,1
+African + Lebanese,1
+Lebanese + Portuguese,1
+Bihari + Lucknowi,1
+Asian + Kerala,1
+Asian + Parsi,1
+Italian + Kerala,1
+Italian + Parsi,1
+Kerala + Parsi,1
+Bakery + Bengali,1
+Bengali + Desserts,1
+Asian + Rajasthani,1
+American + Goan,1
+American + Portuguese,1
+Goan + Portuguese,1
+Beverages + Lebanese,1
+Healthy Food + Lebanese,1
+Juices + Lebanese,1
+Lebanese + Salad,1
+Burger + Charcoal Grill,1
+Asian + Tibetan,1
+Charcoal Grill + Chinese,1
+Charcoal Grill + Continental,1
+Charcoal Grill + Fast Food,1
+Charcoal Grill + Mexican,1
+Arabian + Thai,1
+Andhra + Asian,1
+Asian + Goan,1
+Andhra + Bengali,1
+Andhra + Chettinad,1
+Bengali + Chettinad,1
+Chettinad + Mughlai,1
+Awadhi + Hyderabadi,1
+Greek + Lebanese,1
+Beverages + Rajasthani,1
+Desserts + Rajasthani,1
+Mexican + Rajasthani,1
+Ice Cream + Italian,1
+Arabian + Mughlai,1
+Fast Food + Kerala,1
+Asian + Middle Eastern,1
+Continental + Middle Eastern,1
+Mangalorean + Mughlai,1
+Cafe + Finger Food,1
+British + Japanese,1
+British + Mexican,1
+Japanese + Mexican,1
+Pizza + Street Food,1
+Beverages + European,1
+Continental + Tea,1
+Chinese + Malwani,1
+Malwani + North Indian,1
+Malwani + Seafood,1
+Andhra + Kerala,1
+Andhra + Thai,1
+Goan + Kerala,1
+Goan + Thai,1
+Andhra + Hyderabadi,1
+Goan + Hyderabadi,1
+Goan + South Indian,1
+Hyderabadi + Seafood,1
+Hyderabadi + South Indian,1
+Ice Cream + Mithai,1
+Bengali + Continental,1
+Indian + Italian,1
+Burger + Juices,1
+Finger Food + Juices,1
+Chettinad + Italian,1
+Chettinad + Lebanese,1
+Chettinad + Mexican,1
+Arabian + Mexican,1
+American + Middle Eastern,1
+Fast Food + Mediterranean,1
+Pizza + Tex-Mex,1
+Continental + Sushi,1
+Chinese + Hyderabadi,1
+Hyderabadi + Kashmiri,1
+Chinese + Lucknowi,1
+European + Sushi,1
+British + Chinese,1
+American + Mughlai,1
+Naga + Seafood,1
+Naga + Thai,1
+Middle Eastern + Thai,1
+Kashmiri + Korean,1
+Kashmiri + Thai,1
+Bihari + Fast Food,1
+European + South Indian,1
+Fast Food + Gujarati,1
+Fast Food + Rajasthani,1
+Continental + Kashmiri,1
+Continental + Moroccan,1
+Italian + Kashmiri,1
+Italian + Moroccan,1
+Kashmiri + Moroccan,1
+Moroccan + North Indian,1
+Seafood + Vietnamese,1
+Asian + Lebanese,1
+Raw Meats + Street Food,1
+Korean + Mughlai,1
+Korean + Nepalese,1
+Mughlai + Nepalese,1
+Mughlai + Tibetan,1
+Nepalese + North Indian,1
+American + Deli,1
+Burger + Deli,1
+Deli + Sandwich,1
+Desserts + Middle Eastern,1
+Nepalese + South Indian,1
+South Indian + Tibetan,1
+Cafe + North Eastern,1
+Cafe + Tibetan,1
+Mexican + Salad,1
+Bakery + Parsi,1
+Cafe + Parsi,1
+Healthy Food + Japanese,1
+Healthy Food + Sushi,1
+American + South Indian,1
+Mexican + South Indian,1
+Chinese + Salad,1
+Pizza + South Indian,1
+Indian + Mithai,1
+Lebanese + Turkish,1
+Moroccan + Turkish,1
+Italian + Tibetan,1
+Fast Food + Hyderabadi,1
+Bihari + South Indian,1
+Beverages + Tea,1
+Armenian + North Indian,1
+Fast Food + Maharashtrian,1
+Gujarati + Kashmiri,1
+Gujarati + Maharashtrian,1
+Kashmiri + Maharashtrian,1
+Kashmiri + South Indian,1
+Maharashtrian + Mughlai,1
+Maharashtrian + South Indian,1
+Continental + Modern Indian,1
+Ice Cream + South Indian,1
+Bakery + Naga,1
+Bakery + Tibetan,1
+American + Nepalese,1
+Cafe + Nepalese,1
+Continental + Nepalese,1
+Beverages + Korean,1
+American + Indonesian,1
+American + Spanish,1
+American + Vietnamese,1
+Indonesian + Mexican,1
+Indonesian + Spanish,1
+Italian + Vietnamese,1
+Mexican + Vietnamese,1
+Spanish + Thai,1
+Spanish + Vietnamese,1
+Finger Food + Salad,1
+Pizza + Salad,1
+Afghani + Arabian,1
+Arabian + Pakistani,1
+Burmese + Indonesian,1
+Kerala + Malaysian,1
+Kerala + Sri Lankan,1
+Kerala + Vietnamese,1
+Sri Lankan + Thai,1
+Sri Lankan + Vietnamese,1
+Finger Food + Mughlai,1
+Middle Eastern + Mughlai,1
+Afghani + Fast Food,1
+Fast Food + Finger Food,1
+Korean + Seafood,1
+Asian + Healthy Food,1
+Desserts + Lebanese,1
+Lebanese + South Indian,1
+Mediterranean + South Indian,1
+Healthy Food + Rajasthani,1
+Street Food + Tibetan,1
+Mughlai + Raw Meats,1
+Middle Eastern + Pizza,1
+Indonesian + Korean,1
+Korean + Malaysian,1
+Continental + Mangalorean,1
+French + Goan,1
+French + Mangalorean,1
+Goan + Mangalorean,1
+Finger Food + Greek,1
+Finger Food + Spanish,1
+Charcoal Grill + European,1
+Charcoal Grill + Indonesian,1
+Charcoal Grill + North Indian,1
+Charcoal Grill + Thai,1
+European + Indonesian,1
+Indonesian + North Indian,1
+Asian + Finger Food,1
+Desserts + Modern Indian,1
+European + Modern Indian,1
+Finger Food + Modern Indian,1
+Mediterranean + Modern Indian,1
+German + Italian,1
+Mexican + Mughlai,1
+Burmese + Tibetan,1
+Burmese + Vietnamese,1
+BBQ + Cafe,1
+BBQ + Chinese,1
+BBQ + Mughlai,1
+Cafe + Cajun,1
+Cajun + Chinese,1
+Cajun + Mughlai,1
+Biryani + Burger,1
+Indonesian + Peranakan,1
+Cafe + Indonesian,1
+Coffee and Tea + Indonesian,1
+Coffee and Tea + Italian,1
+Italian + Western,1
+Bakery + Western,1
+Desserts + Western,1
+Ramen + Sushi,1
+French + Western,1
+Asian Fusion + Cafe,1
+European + Kiwi,1
+Asian + Asian Fusion,1
+Asian + Fusion,1
+Asian + Pub Food,1
+Asian Fusion + Filipino,1
+Asian Fusion + Fusion,1
+Asian Fusion + Malaysian,1
+Asian Fusion + Pub Food,1
+Asian Fusion + Thai,1
+Filipino + Fusion,1
+Filipino + Malaysian,1
+Filipino + Pub Food,1
+Filipino + Thai,1
+Fusion + Malaysian,1
+Fusion + Pub Food,1
+Fusion + Thai,1
+Malaysian + Pub Food,1
+Pub Food + Thai,1
+Desserts + Kiwi,1
+Ice Cream + Kiwi,1
+Fish and Chips + Vietnamese,1
+French + Kiwi,1
+Italian + Latin American,1
+Greek + Middle Eastern,1
+Cafe + Scottish,1
+British + French,1
+Cantonese + Japanese,1
+Cantonese + Sushi,1
+British + Seafood,1
+Scottish + Seafood,1
+Scottish + Steak,1
+Curry + North Indian,1
+Afghani + Curry,1
+British + Burger,1
+Grill + Indian,1
+American + Argentine,1
+Contemporary + Mediterranean,1
+Bakery + Indian,1
+Bakery + Kerala,1
+Indian + Kerala,1
+Chinese + Turkish,1
+North Indian + Turkish,1
+Arabian + Desserts,1
+Arabian + European,1
+Arabian + Japanese,1
+Bakery + Japanese,1
+European + Japanese,1
+Bakery + Tea,1
+Bakery + Vegetarian,1
+Cafe + Vegetarian,1
+Tea + Vegetarian,1
+Asian + Grill,1
+Fast Food + Grill,1
+Bakery + Patisserie,1
+Desserts + Patisserie,1
+African + Seafood,1
+African + Sushi,1
+Asian + Tapas,1
+Continental + International,1
+Grill + Ice Cream,1
+Grill + International,1
+Ice Cream + International,1
+Ice Cream + Seafood,1
+Ice Cream + South African,1
+International + South African,1
+European + Grill,1
+Belgian + Beverages,1
+Belgian + Contemporary,1
+Belgian + Desserts,1
+Belgian + Finger Food,1
+Belgian + Healthy Food,1
+Belgian + International,1
+Belgian + Seafood,1
+Beverages + Contemporary,1
+Beverages + Finger Food,1
+Contemporary + Desserts,1
+Contemporary + Finger Food,1
+Contemporary + Healthy Food,1
+Contemporary + International,1
+Contemporary + Seafood,1
+Finger Food + Healthy Food,1
+Finger Food + International,1
+Healthy Food + International,1
+Healthy Food + Seafood,1
+American + German,1
+Finger Food + German,1
+German + Street Food,1
+Asian + Durban,1
+Asian + International,1
+Desserts + Durban,1
+Durban + Indian,1
+Durban + International,1
+Cafe + Deli,1
+Deli + European,1
+Contemporary + Grill,1
+Contemporary + Steak,1
+Contemporary + Sushi,1
+Italian + Steak,1
+European + Steak,1
+South African + Steak,1
+Desserts + Sushi,1
+Mediterranean + Sushi,1
+Finger Food + Grill,1
+Finger Food + South African,1
+Beverages + Spanish,1
+Beverages + Tapas,1
+Desserts + Spanish,1
+Desserts + Tapas,1
+Healthy Food + South African,1
+Healthy Food + Spanish,1
+Healthy Food + Tapas,1
+South African + Spanish,1
+Grill + Street Food,1
+Burger + Contemporary,1
+Burger + Sushi,1
+Chinese + Sri Lankan,1
+American + Sri Lankan,1
+Cafe + Sri Lankan,1
+Continental + Sri Lankan,1
+Beverages + Steak,1
+Coffee and Tea + Patisserie,1
+Izgara + Kebab,1
+Mexican + World Cuisine,1
+D�_ner + Kebab,1
+D�_ner + Turkish Pizza,1
+Restaurant Cafe + Turkish,1
+B�_rek + Desserts,1
+Burger + Izgara,1
+Cafe + World Cuisine,1
+Patisserie + World Cuisine,1
